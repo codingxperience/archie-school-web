@@ -1,0 +1,12 @@
+.frame {
+  border: 1px solid var(--color-border-300);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-height: 320px;
+}
+
+.frame iframe {
+  border: 0;
+  width: 100%;
+  min-height: 320px;
+}

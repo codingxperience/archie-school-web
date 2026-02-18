@@ -1,0 +1,44 @@
+:root {
+  --color-primary-900: #4a1524;
+  --color-primary-700: #6a2034;
+  --color-primary-500: #8b3148;
+
+  --color-academic-700: #1f5a44;
+  --color-academic-500: #2f7a5d;
+  --color-academic-100: #e8f3ed;
+
+  --color-highlight-600: #a97a2a;
+  --color-highlight-100: #f5e8cf;
+
+  --color-surface-0: #ffffff;
+  --color-surface-50: #faf8f5;
+  --color-surface-100: #f2eee8;
+  --color-border-300: #d8cec2;
+
+  --color-text-900: #1c1714;
+  --color-text-700: #4a433e;
+  --color-text-inverse: #ffffff;
+
+  --semantic-primary: var(--color-primary-700);
+  --semantic-surface: var(--color-surface-50);
+  --semantic-accent: var(--color-academic-700);
+  --semantic-highlight: var(--color-highlight-600);
+  --semantic-playful: var(--color-academic-100);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 10px 30px rgba(74, 21, 36, 0.08);
+  --shadow-card: 0 12px 28px rgba(31, 90, 68, 0.08);
+
+  --container-max: 1200px;
+  --space-1: 0.5rem;
+  --space-2: 0.75rem;
+  --space-3: 1rem;
+  --space-4: 1.25rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+}

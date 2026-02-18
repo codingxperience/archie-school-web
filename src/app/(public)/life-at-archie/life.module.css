@@ -1,0 +1,58 @@
+.filterRow {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.filterPill {
+  margin-right: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+
+@supports (gap: 0.6rem) {
+  .filterRow {
+    gap: 0.6rem;
+  }
+
+  .filterPill {
+    margin-right: 0;
+    margin-bottom: 0;
+  }
+}
+
+.filterPill {
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-300);
+  font-size: 0.88rem;
+  background: #fff;
+}
+
+.eventGrid {
+  margin-top: 1.3rem;
+  display: block;
+}
+
+.eventGrid > * + * {
+  margin-top: var(--space-4);
+}
+
+@supports (display: grid) {
+  .eventGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .eventGrid > * + * {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 960px) {
+  @supports (display: grid) {
+    .eventGrid {
+      grid-template-columns: 1fr;
+    }
+  }
+}

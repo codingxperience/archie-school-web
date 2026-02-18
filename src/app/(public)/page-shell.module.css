@@ -1,0 +1,73 @@
+.hero {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  padding: clamp(2rem, 4vw, 4rem) 0;
+}
+
+.heroCard {
+  border: 1px solid var(--color-border-300);
+  border-left: 7px solid var(--color-primary-700);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  background:
+    linear-gradient(165deg, rgba(255, 255, 255, 0.98), rgba(250, 248, 245, 0.98)),
+    radial-gradient(circle at right top, rgba(31, 90, 68, 0.06), transparent 40%);
+}
+
+.heroCard h1 {
+  margin: 0.5rem 0 0.6rem;
+  font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+}
+
+.heroCard p {
+  margin: 0;
+  color: var(--color-text-700);
+  max-width: 70ch;
+}
+
+.split {
+  display: block;
+}
+
+.split > * + * {
+  margin-top: var(--space-6);
+}
+
+@supports (display: grid) {
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+  }
+
+  .split > * + * {
+    margin-top: 0;
+  }
+}
+
+.stack {
+  display: block;
+}
+
+.stack > * + * {
+  margin-top: var(--space-4);
+}
+
+@supports (display: grid) {
+  .stack {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .stack > * + * {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 960px) {
+  @supports (display: grid) {
+    .split {
+      grid-template-columns: 1fr;
+    }
+  }
+}

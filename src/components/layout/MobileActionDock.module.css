@@ -1,0 +1,40 @@
+.dock {
+  position: fixed;
+  bottom: 0.75rem;
+  bottom: calc(0.75rem + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  gap: 0.6rem;
+  background: #fff;
+  padding: 0.5rem;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--color-border-300);
+  z-index: 30;
+}
+
+.dock a {
+  min-width: 6.2rem;
+  text-align: center;
+  font-weight: 700;
+  padding: 0.55rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-100);
+}
+
+.dock a:first-child {
+  color: #fff;
+  background: var(--color-primary-700);
+}
+
+.dock a:last-child {
+  color: #fff;
+  background: var(--color-academic-700);
+}
+
+@media (max-width: 760px) {
+  .dock {
+    display: inline-flex;
+  }
+}

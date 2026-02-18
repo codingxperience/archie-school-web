@@ -1,0 +1,50 @@
+.panel {
+  border: 1px solid #d1c2b1;
+  border-radius: var(--radius-md);
+  background: #fffdf9;
+  padding: var(--space-5);
+  box-shadow: var(--shadow-soft);
+}
+
+.panel h2 {
+  margin-top: 0;
+  margin-bottom: 1.1rem;
+  font-size: 1.1rem;
+}
+
+.panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 3.4rem 1fr;
+  gap: 0.9rem;
+  padding: 0.8rem 0;
+  border-top: 1px dashed #d7ccbf;
+}
+
+.item:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.time {
+  margin: 0;
+  color: var(--color-primary-700);
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+
+.activity {
+  margin: 0;
+  font-weight: 700;
+}
+
+.detail {
+  margin: 0.25rem 0 0;
+  color: var(--color-text-700);
+  font-size: 0.92rem;
+}

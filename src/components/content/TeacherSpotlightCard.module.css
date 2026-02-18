@@ -1,0 +1,49 @@
+.card {
+  border: 1px solid var(--color-border-300);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: block;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+@supports (display: grid) {
+  .card {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+  }
+}
+
+.imageWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  padding: var(--space-5);
+}
+
+.content h3 {
+  margin: 0;
+}
+
+.role {
+  margin: 0.5rem 0 0;
+  color: var(--color-academic-700);
+  font-weight: 700;
+}
+
+.credentials {
+  margin: 0.35rem 0 0.8rem;
+  font-size: 0.9rem;
+  color: var(--color-text-700);
+}
+
+@media (max-width: 760px) {
+  @supports (display: grid) {
+    .card {
+      grid-template-columns: 1fr;
+    }
+  }
+}

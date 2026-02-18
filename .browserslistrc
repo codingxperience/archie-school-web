@@ -1,0 +1,10 @@
+# Production support baseline (legacy-friendly, excludes unsupported IE11)
+> 0.25%
+not dead
+not op_mini all
+Chrome >= 80
+Edge >= 79
+Firefox >= 78
+Safari >= 13
+iOS >= 13
+Android >= 8

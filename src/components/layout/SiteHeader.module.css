@@ -1,0 +1,120 @@
+.header {
+  background: #fff;
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+  border-bottom: 1px solid var(--color-border-300);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.inner {
+  min-height: 4.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  flex-direction: column;
+}
+
+.brandMain {
+  font-weight: 800;
+  color: var(--color-primary-900);
+  letter-spacing: 0.14em;
+  font-size: 1rem;
+}
+
+.brandSub {
+  font-size: 0.86rem;
+  color: var(--color-text-700);
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  font-size: 0.92rem;
+}
+
+.navList li {
+  margin-right: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.navList li:last-child {
+  margin-right: 0;
+}
+
+@supports (gap: 1rem) {
+  .navList {
+    gap: 1rem;
+  }
+
+  .navList li {
+    margin-right: 0;
+    margin-bottom: 0;
+  }
+}
+
+.navList a {
+  padding: 0.45rem 0.56rem;
+  border-radius: 0.5rem;
+}
+
+.navList a:hover {
+  background: var(--color-surface-100);
+}
+
+@media (max-width: 1080px) {
+  .navList {
+    max-width: 100%;
+    gap: 0.6rem;
+  }
+
+  .navList a {
+    padding: 0.4rem 0.5rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.75rem 0;
+  }
+
+  .navList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 0.4rem;
+  }
+
+  .navList li {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 0;
+  }
+
+  .navList a {
+    display: block;
+    width: 100%;
+    background: #fff;
+    border: 1px solid var(--color-border-300);
+    text-align: center;
+  }
+}
+
+@media (max-width: 460px) {
+  .navList {
+    grid-template-columns: 1fr;
+  }
+}

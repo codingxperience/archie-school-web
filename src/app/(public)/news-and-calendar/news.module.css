@@ -1,0 +1,28 @@
+.newsGrid {
+  margin-top: 1.2rem;
+  display: block;
+}
+
+.newsGrid > * + * {
+  margin-top: var(--space-4);
+}
+
+@supports (display: grid) {
+  .newsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .newsGrid > * + * {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  @supports (display: grid) {
+    .newsGrid {
+      grid-template-columns: 1fr;
+    }
+  }
+}

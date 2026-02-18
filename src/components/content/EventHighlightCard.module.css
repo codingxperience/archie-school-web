@@ -1,0 +1,29 @@
+.card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-300);
+  background: #fff;
+  padding: var(--space-5);
+}
+
+.card h3 {
+  margin: 0.45rem 0;
+}
+
+.category {
+  margin: 0;
+  color: var(--color-primary-700);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.date {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-academic-700);
+}
+
+.card p:last-child {
+  color: var(--color-text-700);
+}
